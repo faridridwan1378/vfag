@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2025-12-23T06:33:38.847Z",
+  "sourceUrl": "https://019b49df-7170-7d79-bb20-4855588a0aba.arena.site/?embed=true",
+  "notes": "ZIP dibuat dari aplikasi (client-side). Jika file tidak bisa di-fetch dari deploy, digunakan fallback template.",
+  "files": [
+    "index.html",
+    "package.json",
+    "server.js",
+    "functions/api/jsonbin/b.js",
+    "functions/api/jsonbin/b/[id].js",
+    "functions/api/jsonbin/b/[id]/latest.js"
+  ]
+}
